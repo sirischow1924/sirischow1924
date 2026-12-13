@@ -35,8 +35,8 @@ Seeking internship opportunities to gain practical industry experience, contribu
 
 ## 📫 Connect With Me
 - **GitHub:** [@sirischow1924](https://github.com/sirischow1924)
-- **LinkedIn:** Add your LinkedIn profile URL
-- **Email:** Add your professional email address
+- **LinkedIn:** https://www.linkedin.com/in/sireesha-polineni-63704b340/
+- **Email:** sirischow1924@gmail.com
 
 ## ⚡ A Little About Me
 I believe in continuous learning, building projects, and improving my skills every day.
