@@ -72,7 +72,7 @@
 <img src="https://img.shields.io/badge/GitHub-My_Profile-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="Yhttps://www.linkedin.com/in/sireesha-polineni-63704b340/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
@@ -86,7 +86,7 @@
 
 </div>
 
-I'm a Final Year Computer Science Engineering student passionate about software development, Python programming, Artificial Intelligence, and Machine Learning.
+I'm a Computer Science Engineering student passionate about software development, Python programming, Artificial Intelligence, and Machine Learning.
 
 I enjoy exploring new technologies, developing practical applications, and transforming ideas into meaningful projects.
 
@@ -227,11 +227,11 @@ An analytics solution designed to monitor environmental conditions, analyze sens
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/sireesha-polineni-63704b340/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:sirischow1924@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
