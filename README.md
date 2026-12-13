@@ -1,4 +1,8 @@
+<div align="center">
+  <img src="profile-banner.svg" width="100%" alt="Siri GitHub Banner"/>
+</div>
 
+<br/>
 <div align="center">
 
 # 👋 Hi, I'm Siri!
