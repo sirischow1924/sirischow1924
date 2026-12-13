@@ -1,4 +1,55 @@
 
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#080B2B"/>
+    <stop offset="0.35" stop-color="#401078"/>
+    <stop offset="0.68" stop-color="#124E9A"/>
+    <stop offset="1" stop-color="#061D38"/>
+  </linearGradient>
+  <linearGradient id="wave" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#FF4ECD"/>
+    <stop offset="0.5" stop-color="#8B5CF6"/>
+    <stop offset="1" stop-color="#22D3EE"/>
+  </linearGradient>
+  <radialGradient id="glow">
+    <stop stop-color="#A855F7" stop-opacity=".65"/>
+    <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="blur">
+    <feGaussianBlur stdDeviation="35"/>
+  </filter>
+</defs>
+
+<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+
+<circle cx="900" cy="70" r="210" fill="url(#glow)" filter="url(#blur)"/>
+<circle cx="1120" cy="270" r="170" fill="#06B6D4" opacity=".22" filter="url(#blur)"/>
+<circle cx="180" cy="300" r="170" fill="#EC4899" opacity=".2" filter="url(#blur)"/>
+
+<path d="M0 245 C250 110 400 330 650 210 S1000 110 1200 190 L1200 320 L0 320Z" fill="url(#wave)" opacity=".17"/>
+<path d="M0 270 C250 150 430 320 680 235 S1020 145 1200 220" stroke="url(#wave)" stroke-width="3" opacity=".7"/>
+<path d="M0 290 C250 170 430 340 680 255 S1020 165 1200 240" stroke="#22D3EE" stroke-width="1.5" opacity=".5"/>
+
+<g fill="#FFFFFF" opacity=".8">
+<circle cx="850" cy="45" r="2"/>
+<circle cx="970" cy="90" r="3"/>
+<circle cx="1100" cy="55" r="2"/>
+<circle cx="780" cy="160" r="2"/>
+<circle cx="1080" cy="180" r="3"/>
+<circle cx="920" cy="255" r="2"/>
+</g>
+
+<text x="75" y="85" font-family="Arial" font-size="17" letter-spacing="5" fill="#67E8F9">WELCOME TO MY DEVELOPER SPACE</text>
+<text x="70" y="165" font-family="Arial" font-size="66" font-weight="bold" fill="#FFFFFF">Hi, I'm Siri!</text>
+<text x="75" y="210" font-family="Arial" font-size="23" fill="#E9D5FF">Aspiring Software Developer</text>
+<text x="75" y="252" font-family="Arial" font-size="17" fill="#A5F3FC">PYTHON  •  AI &amp; ML  •  DATA ANALYTICS</text>
+
+<rect x="940" y="90" width="175" height="120" rx="22" fill="#FFFFFF" fill-opacity=".09" stroke="#A5F3FC" stroke-opacity=".65"/>
+<text x="973" y="151" font-family="monospace" font-size="42" font-weight="bold" fill="#67E8F9">&lt;/&gt;</text>
+<text x="965" y="180" font-family="Arial" font-size="13" letter-spacing="2" fill="#FFFFFF">CODE &amp; CREATE</text>
+</svg>
+
 <div align="center">
 
 <img src="profile-banner.svg" width="100%" alt="Siri Developer Banner"/>
