@@ -1,82 +1,93 @@
+
 <div align="center">
 
-<img src="assets/siri-hero.svg" alt="Siri Polineni — Computer Science Engineering student, Python, AI and Machine Learning" width="100%">
+<img src="assets/siri-hero.svg" width="100%" alt="Siri Polineni Developer Profile">
 
-<br>
+# Siri Polineni
 
-**Computer Science Engineering Student · Python · AI & Machine Learning · Data Analytics**
+### Computer Science Engineering Student
+**Python | AI & Machine Learning | Data Analytics**
 
-[GitHub](https://github.com/siris24) &nbsp;·&nbsp;
-[LinkedIn](https://www.linkedin.com/in/sireesha-polineni-63704b340) &nbsp;·&nbsp;
+[GitHub](https://github.com/siris24) |
+[LinkedIn](https://www.linkedin.com/in/sireesha-polineni-63704b340/) |
 [Portfolio](https://portfolio-siri-dcba.vercel.app/)
 
 </div>
 
 ---
 
-## About
+## About Me
 
-I’m **Siri Polineni**, a Computer Science Engineering student at **QIS College of Engineering and Technology**. I enjoy building practical projects with Python, exploring machine learning and computer vision, and turning technical ideas into useful applications.
+I'm Siri Polineni, a Computer Science Engineering student at QIS College of Engineering and Technology.
 
-I’m currently strengthening my foundations in software development, data analytics, and AI/ML through hands-on projects.
+I enjoy building practical projects using Python, exploring Machine Learning and Computer Vision, and developing useful applications.
 
 ## Education
 
-**B.Tech — Computer Science Engineering**  
-QIS College of Engineering and Technology · 2023–2027  
-**CGPA: 8.2/10**
+**B.Tech – Computer Science Engineering**
 
-## Selected work
+QIS College of Engineering and Technology
 
-| Project | What it explores | Source |
-|---|---|---|
-| **AtmoSync — Micro-Climate Analytics** | A data analytics project with a Streamlit dashboard, SQL analysis, Kafka-based sensor streaming, and Docker. | [Repository](https://github.com/sirischow1924/AtmoSync) |
-| **Portfolio website** | Personal portfolio project; a live deployment is linked from the repository. | [Repository](https://github.com/siris24/portfolio) · [Live site](https://portfolio-siri-dcba.vercel.app/) |
-| **Solar Panel project** | Public project repository. | [Repository](https://github.com/siris24/Solar-panel-) |
+2023–2027 | CGPA: 8.2/10
 
-I have also worked on **Hill Climbing Race — Hand Gesture Control** using Python, OpenCV, and MediaPipe, and an **Emotion Detection Using ML** project using Python, OpenCV, and TensorFlow. The exact implementation details of the latter are being refined, so I’m keeping its description intentionally brief.
+## Projects
 
-## Skills
+### 1. AtmoSync – Micro-Climate Analytics
+- Python
+- Streamlit
+- SQL
+- Apache Kafka
+- Docker
 
-**Programming & data**  
-Python · SQL · Microsoft Excel
+[View Project](https://github.com/sirischow1924/AtmoSync)
 
-**AI, ML & computer vision**  
-Machine Learning (foundational) · OpenCV · MediaPipe · TensorFlow · Computer Vision
+### 2. Hill Climbing Race – Hand Gesture Control
+- Python
+- OpenCV
+- MediaPipe
 
-**Tools & platforms**  
-VS Code · MySQL · Streamlit · Kafka · Docker
+### 3. Emotion Detection Using ML
+- Python
+- OpenCV
+- TensorFlow
 
-**Data workflow**  
-Pandas · NumPy · Data cleaning · Data visualization · SQL analysis
+## Technical Skills
+
+**Programming:** Python, SQL
+
+**Data Tools:** Microsoft Excel, Pandas, NumPy
+
+**AI & ML:** Machine Learning, Computer Vision
+
+**Technologies:** OpenCV, MediaPipe, TensorFlow
+
+**Development Tools:** VS Code, MySQL, Docker, Kafka, Streamlit
 
 ## Certifications
 
-- NPTEL — Data Analytics with Python
-- AICTE — AIML Virtual Internship
-- AICTE C18 — Data Science Master Virtual Internship
-- RapidMiner — Data Engineering in Python, Applications and Use Cases (Exam)
+- NPTEL – Data Analytics with Python
+- AICTE – AIML Virtual Internship
+- AICTE C18 – Data Science Master Virtual Internship
+- RapidMiner – Data Engineering in Python
 
-## GitHub activity
-
-The calendar below is a live contribution-graph embed sourced from public GitHub contribution activity. It is not a hand-made count or a claim about streaks.
+## GitHub Contributions
 
 <div align="center">
 
-[![Siri's GitHub contribution graph](https://ghchart.rshah.org/701A3D/siris24)](https://github.com/siris24)
+[![GitHub Contribution Graph](https://ghchart.rshah.org/701A3D/siris24)](https://github.com/siris24)
 
 </div>
 
-## Find me online
+## Connect With Me
 
-- **GitHub:** [@siris24](https://github.com/siris24)
-- **LinkedIn:** [Sireesha Polineni](https://www.linkedin.com/in/sireesha-polineni-63704b340/)
-- **Portfolio:** [portfolio-siri-dcba.vercel.app](https://portfolio-siri-dcba.vercel.app/)
+- GitHub: https://github.com/siris24
+- LinkedIn: https://www.linkedin.com/in/sireesha-polineni-63704b340/
+- Portfolio: https://portfolio-siri-dcba.vercel.app/
 
 <div align="center">
 
-<img src="assets/siri-footer.svg" alt="Burgundy technical line motif" width="100%">
+<img src="assets/siri-footer.svg" width="100%" alt="Decorative burgundy footer">
 
-<sub>Building thoughtfully. Learning continuously.</sub>
+**Building thoughtfully. Learning continuously.**
 
 </div>
