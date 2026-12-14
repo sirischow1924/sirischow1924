@@ -1,16 +1,13 @@
-
 <div align="center">
 
-<img src="assets/siri-hero.svg" width="100%" alt="Siri Polineni Developer Profile">
+<img src="assets/hero.svg" alt="Sirischow1924 — Data Analytics" width="100%" />
 
-# Siri Polineni
+### Turning data into clear, useful insights.
 
-### Computer Science Engineering Student
-**Python | AI & Machine Learning | Data Analytics**
+**Aspiring Data Analyst** · Python · SQL · Data Analytics
 
-[GitHub](https://github.com/siris24) |
-[LinkedIn](https://www.linkedin.com/in/sireesha-polineni-63704b340/) |
-[Portfolio](https://portfolio-siri-dcba.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-sirischow1924-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sirischow1924)
+[![AtmoSync](https://img.shields.io/badge/Featured_Project-AtmoSync-242424?style=for-the-badge&logo=github)](https://github.com/sirischow1924/AtmoSync)
 
 </div>
 
@@ -18,76 +15,56 @@
 
 ## About Me
 
-I'm Siri Polineni, a Computer Science Engineering student at QIS College of Engineering and Technology.
+I'm building my skills in **Data Analytics**, with a focus on using Python and SQL to explore data, find patterns, and communicate insights.
 
-I enjoy building practical projects using Python, exploring Machine Learning and Computer Vision, and developing useful applications.
+- Learning and practising Python for data analysis.
+- Working with SQL for querying and analysing datasets.
+- Building hands-on analytics projects and documenting my progress.
+- Interested in practical, data-driven problem solving.
 
-## Education
+## Tech Stack
 
-**B.Tech – Computer Science Engineering**
+<p>
+  <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-111111?style=flat-square&logo=postgresql&logoColor=4169E1" alt="SQL" />
+  <img src="https://img.shields.io/badge/Pandas-111111?style=flat-square&logo=pandas&logoColor=150458" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-111111?style=flat-square&logo=numpy&logoColor=013243" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Streamlit-111111?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-111111?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+  <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
-QIS College of Engineering and Technology
+## Featured Project
 
-2023–2027 | CGPA: 8.2/10
+### [AtmoSync — Micro-Climate Analytics](https://github.com/sirischow1924/AtmoSync)
 
-## Projects
+A hands-on analytics project focused on monitoring simulated cold-chain container sensor readings and identifying potential spoilage risk.
 
-### 1. AtmoSync – Micro-Climate Analytics
-- Python
-- Streamlit
-- SQL
-- Apache Kafka
-- Docker
+- Generates sensor readings for temperature, humidity and vibration.
+- Cleans and analyses sensor data using Python.
+- Uses SQL/SQLite for analytical queries.
+- Presents insights through a Streamlit dashboard.
+- Includes a Docker-based setup and Kafka integration work.
 
-[View Project](https://github.com/sirischow1924/AtmoSync)
+**Repository:** [github.com/sirischow1924/AtmoSync](https://github.com/sirischow1924/AtmoSync)
 
-### 2. Hill Climbing Race – Hand Gesture Control
-- Python
-- OpenCV
-- MediaPipe
+## Current Learning Focus
 
-### 3. Emotion Detection Using ML
-- Python
-- OpenCV
-- TensorFlow
+- Python fundamentals for data analysis
+- Data cleaning and exploratory data analysis
+- SQL queries, filtering, grouping and joins
+- Communicating findings through visualisations and dashboards
 
-## Technical Skills
+## GitHub
 
-**Programming:** Python, SQL
+Explore my repositories and follow my learning progress:
 
-**Data Tools:** Microsoft Excel, Pandas, NumPy
-
-**AI & ML:** Machine Learning, Computer Vision
-
-**Technologies:** OpenCV, MediaPipe, TensorFlow
-
-**Development Tools:** VS Code, MySQL, Docker, Kafka, Streamlit
-
-## Certifications
-
-- NPTEL – Data Analytics with Python
-- AICTE – AIML Virtual Internship
-- AICTE C18 – Data Science Master Virtual Internship
-- RapidMiner – Data Engineering in Python
-
-## GitHub Contributions
+- [Repositories](https://github.com/sirischow1924?tab=repositories)
+- [Contribution activity](https://github.com/sirischow1924?tab=overview)
 
 <div align="center">
-
-[![GitHub Contribution Graph](https://ghchart.rshah.org/701A3D/siris24)](https://github.com/siris24)
-
-</div>
-
-## Connect With Me
-
-- GitHub: https://github.com/siris24
-- LinkedIn: https://www.linkedin.com/in/sireesha-polineni-63704b340/
-- Portfolio: https://portfolio-siri-dcba.vercel.app/
-
-<div align="center">
-
-<img src="assets/siri-footer.svg" width="100%" alt="Decorative burgundy footer">
-
-**Building thoughtfully. Learning continuously.**
-
+  <img src="assets/footer.svg" alt="Keep learning. Keep building." width="100%" />
+  <sub>Built with curiosity, consistency, and code.</sub>
 </div>
